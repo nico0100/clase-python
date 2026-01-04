@@ -1,0 +1,17 @@
+Los datos son:
+
+Nombres: Lucas
+Apellidos: Dalto
+----------
+Nombres: Matias
+Apellidos: Zing
+----------
+Nombres: Camila
+Apellidos: Dalto
+----------
+Nombres: Pedro
+Apellidos: Robetix
+----------
+Nombres: Roberto
+Apellidos: tarado
+----------
